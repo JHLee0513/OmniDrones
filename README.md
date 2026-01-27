@@ -51,3 +51,5 @@ Please cite [this paper](https://arxiv.org/abs/2309.12825) if you use *OmniDrone
 ## Acknowledgement
 
 Some of the abstractions and implementation was heavily inspired by [Isaac Lab](https://github.com/isaac-sim/IsaacLab).
+
+Drone Racing related assets taken from [isaac_drone_racer](https://github.com/kousheekc/isaac_drone_racer).
